@@ -1,0 +1,4 @@
+-keep class com.aiautochat.** { *; }
+-keep class androidx.car.app.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**

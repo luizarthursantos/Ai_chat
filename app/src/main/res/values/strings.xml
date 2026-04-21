@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Auto Chat</string>
+
+    <!-- Provider display names -->
+    <string-array name="provider_display_names">
+        <item>Claude (Anthropic)</item>
+        <item>DeepSeek</item>
+        <item>OpenAI</item>
+        <item>Custom (OpenAI Compatible)</item>
+    </string-array>
+
+    <string-array name="provider_ids">
+        <item>claude</item>
+        <item>deepseek</item>
+        <item>openai</item>
+        <item>custom</item>
+    </string-array>
+</resources>
